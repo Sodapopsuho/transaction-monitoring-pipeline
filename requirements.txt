@@ -1,0 +1,7 @@
+psycopg2-binary
+faker
+pandas
+streamlit
+plotly
+python-dotenv
+pytest
